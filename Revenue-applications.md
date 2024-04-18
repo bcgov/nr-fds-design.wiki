@@ -11,7 +11,9 @@ Welcome to the nr-fds-design wiki!
 
 # Sprint Reviews
 
-### Sprint Appraisal - Apr 30 2024
+### Schedule
+
+#### Sprint Appraisal - Apr 30 2024
 
 ### Sprint Billing
 
