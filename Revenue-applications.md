@@ -1,11 +1,30 @@
 Welcome to the nr-fds-design wiki!
 
 
-# Participants
+# Discovery contributors
 
 ### Timber pricing branch
+- Glenn Beauvais
+- Sabina Ghazarian
+- Tony Wipfli
 
-### Region pricing areas
+### Regional pricing areas
+
+Coast
+- Caitlin Malloch
+- Fred von Westarp
+- Ross Harris
+
+North
+- Kris Cooke
+- Bruce Sullivan
+
+South
+- Dwayne Anderson
+- Gretchen Prystawick
+- Frank Caffrey
+- James Shook
+- Mark Messmer
 
 ### District staff
 
