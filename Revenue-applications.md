@@ -31,4 +31,4 @@ Welcome to the nr-fds-design wiki!
 
 ### Sprint J
 
-##3 Sprint K
+### Sprint K
