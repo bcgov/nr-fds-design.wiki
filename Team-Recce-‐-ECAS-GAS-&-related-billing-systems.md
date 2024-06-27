@@ -20,25 +20,7 @@ Email jack.sam@gov.bc.ca for a recurring MS Teams invite.
 
 ### Sprint Cruise 
 
-### Sprint D
 
-### Sprint E
-
-### Sprint F
-
-### Sprint G
-
-### Sprint H
-
-### Sprint I
-
-### Sprint J
-
-### Sprint K
-
-### Sprint Logging/License/Lease
-
-### Sprint Mark/Milling
 
 # Discovery contributors
 
@@ -47,7 +29,7 @@ Email jack.sam@gov.bc.ca for a recurring MS Teams invite.
 - Sabina Ghazarian
 - Tony Wipfli
 
-### Regional pricing areas
+### Pricing areas
 
 Coast
 - Caitlin Malloch
@@ -55,15 +37,15 @@ Coast
 - Ross Harris
 
 North
-- Kris Cooke
-- Bruce Sullivan
-
-South
 - Dwayne Anderson
 - Gretchen Prystawick
 - Frank Caffrey
 - James Shook
 - Mark Messmer
+
+South
+- Kris Cooke
+- Bruce Sullivan
 
 ### District staff
 
