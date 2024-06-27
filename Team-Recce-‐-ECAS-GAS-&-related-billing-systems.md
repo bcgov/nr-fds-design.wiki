@@ -8,7 +8,7 @@ The lives sessions will be recorded so you can choose to watch the recordings at
 
 ### Schedule
 
-Sprint Reviews are scheduled every 3 weeks on Tuesdays at 11am.
+Sprint Reviews are scheduled every 4 weeks on Wednesdays at 11am.
 Email jack.sam@gov.bc.ca for a recurring MS Teams invite.
 
 #### Sprint Appraisal - Apr 30 2024
